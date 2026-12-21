@@ -1,13 +1,14 @@
-;; (load "src/Ray.fasl")
-
 (defclass HitRecord ()
   ((trace
+    :initarg :trace
     :accessor hit-recode-trace
     :initform 0.0)
    (point
+    :initarg :point
     :accessor hit-recode-point
     :initform #(0 0 0))
    (normal
+    :initarg :normal
     :accessor hit-recode-normal
     :initform #(0 0 0))
    (material-pointer
